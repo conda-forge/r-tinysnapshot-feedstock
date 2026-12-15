@@ -3,7 +3,7 @@
 
 package:
   name: r-tinysnapshot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca372c2c4b1d328c57c046dafedcbc7575e0fb54c01201f9cd6a09c1cd2819e4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
